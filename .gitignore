@@ -23,3 +23,5 @@ build/
 
 # Editeurs PyCharm
 .idea/
+
+.coverage

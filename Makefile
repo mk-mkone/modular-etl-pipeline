@@ -16,4 +16,13 @@ ps:
 build:
 	docker-compose build
 
-.PHONY: up down restart logs ps build
+test:
+	pytest -v tests
+
+test-cov:
+	pytest --cov=etl_core --cov-report=term tests
+
+lint:
+	flake8 etl_core tests
+
+.PHONY: up down restart logs ps build test test-cov lint

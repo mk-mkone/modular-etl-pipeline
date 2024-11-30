@@ -101,3 +101,8 @@ This project is designed for scalability and team collaboration.
 New connectors or transformation logic can be easily added by implementing abstract base classes in `etl_core`.
 
 ---
+
+## 📝 License
+
+This project is licensed under the [MIT License](LICENSE).  
+You are free to use, modify, and distribute it under the conditions stated in the license file.

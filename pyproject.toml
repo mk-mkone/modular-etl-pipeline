@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "etl-framework"
+version = "0.1.0"
+description = "Modular ETL framework with task abstraction and orchestration"
+authors = [
+    { name="Mohamed K.", email="contact@mkstudio.dev" }
+]
+readme = "README.md"
+license = {text = "MIT"}
+dependencies = [
+    "pandas",
+    "boto3",
+    "pymongo"
+]
+
+[project.optional-dependencies]
+dev = []
+
+[tool.setuptools]
+packages = ["etl_core"]
+
+[tool.setuptools.package-dir]
+"" = "."

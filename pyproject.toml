@@ -14,7 +14,8 @@ license = {text = "MIT"}
 dependencies = [
     "pandas",
     "boto3",
-    "pymongo"
+    "pymongo",
+    "dotenv"
 ]
 
 [project.optional-dependencies]

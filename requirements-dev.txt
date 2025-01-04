@@ -6,3 +6,6 @@ isort
 moto
 dotenv
 pyarrow
+openpyxl
+mongomock
+pyiceberg

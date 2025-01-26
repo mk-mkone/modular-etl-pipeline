@@ -8,7 +8,7 @@ class BaseTask(ABC):
     """
 
     @abstractmethod
-    def run(self) -> Any:
+    def execute(self) -> Any:
         """Execute the task and return its output."""
         pass
 
@@ -17,4 +17,4 @@ class BaseTask(ABC):
         return []
 
     def __call__(self):
-        return self.run()
+        return self.execute()

@@ -15,7 +15,8 @@ dependencies = [
     "pandas",
     "boto3",
     "pymongo",
-    "dotenv"
+    "dotenv",
+    "graphviz"
 ]
 
 [project.optional-dependencies]

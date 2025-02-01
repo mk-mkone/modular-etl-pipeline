@@ -1,0 +1,4 @@
+join_on: user_id
+filter:
+  field: amount
+  min: 100

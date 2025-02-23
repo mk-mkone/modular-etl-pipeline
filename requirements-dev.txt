@@ -12,3 +12,4 @@ pyiceberg
 graphviz
 pyyaml
 black
+mkdocs-material

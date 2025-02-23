@@ -1,0 +1,10 @@
+site_name: ETL Framework
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Demo Pipeline: pipeline.md
+  - Architecture: architecture.md
+  - Configuration: config.md
+  - Connectors: connectors.md
+  - Orchestration: orchestration.md

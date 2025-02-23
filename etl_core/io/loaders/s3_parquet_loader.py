@@ -4,6 +4,7 @@ import io
 from etl_core.io.loaders.base_io_loader import BaseLoader
 from etl_core.config import aws, logger
 
+
 class S3ParquetLoader(BaseLoader):
     """
     Loads a Parquet file from S3 into a pandas DataFrame.

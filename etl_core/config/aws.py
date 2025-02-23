@@ -1,5 +1,6 @@
 import os
 
+
 class AWSConfig:
     """Configuration for AWS-related credentials and parameters."""
 

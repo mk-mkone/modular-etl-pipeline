@@ -2,6 +2,7 @@ from etl_core.base import SourceTask, TransformTask, TargetTask
 
 # Simulate a full mini-pipeline with multiple task steps
 
+
 class Step1(SourceTask):
     def load(self):
         return [1, 2, 3]
@@ -9,6 +10,7 @@ class Step1(SourceTask):
     def execute(self):
         self.data = self.load()
         return self.data
+
 
 class Step2(TransformTask):
     def requires(self):
@@ -22,6 +24,7 @@ class Step2(TransformTask):
         self.data = self.transform(inputs[0])
         return self.data
 
+
 class Step3(TransformTask):
     def requires(self):
         return [Step2()]
@@ -33,6 +36,7 @@ class Step3(TransformTask):
         inputs = [dep.execute() for dep in self.requires()]
         self.data = self.transform(inputs[0])
         return self.data
+
 
 class FinalTarget(TargetTask):
     def requires(self):
@@ -46,7 +50,9 @@ class FinalTarget(TargetTask):
         inputs = [dep.execute() for dep in self.requires()]
         self.write(inputs[0])
 
+
 # ---------------------- Integration Test ----------------------
+
 
 def test_pipeline_end_to_end(capfd):
     target = FinalTarget()

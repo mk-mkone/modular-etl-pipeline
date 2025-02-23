@@ -22,6 +22,9 @@ test:
 test-cov:
 	pytest --cov=etl_core --cov-report=term tests
 
+format:
+	black etl_core pipelines tests
+
 lint:
 	flake8 etl_core tests
 

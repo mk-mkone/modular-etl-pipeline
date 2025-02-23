@@ -3,6 +3,7 @@ from etl_core.io.writers.base_io_writer import BaseWriter
 from etl_core.config import logger
 import pandas as pd
 
+
 class MongoWriter(BaseWriter):
     """
     Inserts pandas DataFrame rows as documents into a MongoDB collection.

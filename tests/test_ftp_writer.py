@@ -3,6 +3,7 @@ from unittest.mock import patch, MagicMock
 from etl_core.io.writers.ftp_writer import FTPWriter
 import io
 
+
 @patch("etl_core.io.writers.ftp_writer.FTP")
 def test_ftp_writer_uploads_csv(mock_ftp_class):
     df = pd.DataFrame({"a": [1], "b": ["x"]})

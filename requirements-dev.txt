@@ -11,3 +11,4 @@ mongomock
 pyiceberg
 graphviz
 pyyaml
+black

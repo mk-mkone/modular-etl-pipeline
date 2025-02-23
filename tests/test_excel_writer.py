@@ -1,6 +1,7 @@
 import pandas as pd
 from etl_core.io.writers.excel_writer import ExcelWriter
 
+
 def test_excel_writer_creates_xlsx(tmp_path):
     df = pd.DataFrame({"id": [10], "value": ["x"]})
     path = tmp_path / "output.xlsx"

@@ -2,6 +2,7 @@ import os
 import boto3
 import json
 
+
 class SecretsManager:
     def __init__(self, region_name=None):
         self.region = region_name or os.getenv("AWS_REGION", "us-east-1")

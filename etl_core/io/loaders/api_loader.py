@@ -3,6 +3,7 @@ import requests
 from etl_core.io.loaders.base_io_loader import BaseLoader
 from etl_core.config import logger
 
+
 class APILoader(BaseLoader):
     """
     Loads data from a REST API endpoint into a pandas DataFrame.

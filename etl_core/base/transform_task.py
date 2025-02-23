@@ -2,6 +2,7 @@ from abc import abstractmethod
 from typing import Any
 from .base_task import BaseTask
 
+
 class TransformTask(BaseTask):
     @abstractmethod
     def transform(self, *inputs: Any) -> Any:

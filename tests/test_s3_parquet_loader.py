@@ -5,12 +5,13 @@ import io
 from etl_core.io.loaders.s3_parquet_loader import S3ParquetLoader
 from etl_core.config import aws
 
+
 @mock_aws
 def test_s3_parquet_loader_reads_dataframe():
     s3 = boto3.client("s3", region_name=aws.region)
     s3.create_bucket(
         Bucket=aws.s3_bucket,
-        CreateBucketConfiguration={"LocationConstraint": aws.region}
+        CreateBucketConfiguration={"LocationConstraint": aws.region},
     )
 
     test_df = pd.DataFrame({"col1": [1, 2, 3], "col2": ["a", "b", "c"]})

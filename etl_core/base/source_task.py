@@ -2,6 +2,7 @@ from abc import abstractmethod
 from typing import Any
 from .base_task import BaseTask
 
+
 class SourceTask(BaseTask):
     @abstractmethod
     def load(self) -> Any:

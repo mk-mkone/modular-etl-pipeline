@@ -2,6 +2,7 @@ from typing import List, Callable, Optional, Dict, Set
 from etl_core.base.base_task import BaseTask
 from etl_core.config import logger
 
+
 class PipelineExecutor:
     """
     Executes a DAG of ETL tasks with dependency management.

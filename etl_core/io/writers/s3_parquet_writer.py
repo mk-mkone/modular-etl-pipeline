@@ -4,6 +4,7 @@ import pandas as pd
 from etl_core.io.writers.base_io_writer import BaseWriter
 from etl_core.config import aws, logger
 
+
 class S3ParquetWriter(BaseWriter):
     """
     Writes a pandas DataFrame to S3 in Parquet format.

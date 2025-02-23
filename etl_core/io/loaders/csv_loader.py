@@ -2,6 +2,7 @@ import pandas as pd
 from etl_core.io.loaders.base_io_loader import BaseLoader
 from etl_core.config import logger
 
+
 class CSVLoader(BaseLoader):
     """
     Loads data from a CSV file into a pandas DataFrame.

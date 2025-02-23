@@ -2,6 +2,7 @@ import pandas as pd
 from unittest.mock import patch, MagicMock
 from etl_core.io.loaders.iceberg_loader import IcebergLoader
 
+
 @patch("etl_core.io.loaders.iceberg_loader.load_catalog")
 def test_iceberg_loader_reads_table(mock_load_catalog):
     mock_table = MagicMock()

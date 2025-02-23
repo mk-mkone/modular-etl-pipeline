@@ -4,6 +4,7 @@ import io
 from etl_core.io.writers.base_io_writer import BaseWriter
 from etl_core.config import logger
 
+
 class FTPWriter(BaseWriter):
     """
     Writes a CSV to an FTP server from a pandas DataFrame.
@@ -23,5 +24,7 @@ class FTPWriter(BaseWriter):
 
         ftp = FTP(self.host)
         ftp.login(self.username, self.password)
-        ftp.storbinary(f"STOR {self.filepath}", io.BytesIO(buffer.read().encode("utf-8")))
+        ftp.storbinary(
+            f"STOR {self.filepath}", io.BytesIO(buffer.read().encode("utf-8"))
+        )
         ftp.quit()

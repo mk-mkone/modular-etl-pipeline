@@ -1,11 +1,13 @@
 import logging
 from etl_core.config.logging import setup_logger
 
+
 def test_logger_level_setting(monkeypatch):
     monkeypatch.setenv("LOG_LEVEL", "DEBUG")
     logger = setup_logger("test_logger")
     assert logger.level == logging.DEBUG
     assert any(isinstance(h, logging.StreamHandler) for h in logger.handlers)
+
 
 # ---------- SecretsManager test with mocking ----------
 
@@ -13,6 +15,7 @@ import boto3
 from moto import mock_aws
 import json
 from etl_core.config.secrets import SecretsManager
+
 
 @mock_aws
 def test_secretsmanager_get_secret():

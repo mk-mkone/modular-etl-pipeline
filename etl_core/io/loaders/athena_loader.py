@@ -4,6 +4,7 @@ import time
 from etl_core.io.loaders.base_io_loader import BaseLoader
 from etl_core.config import aws, logger
 
+
 class AthenaLoader(BaseLoader):
     """
     Loads data from AWS Athena query into a pandas DataFrame.

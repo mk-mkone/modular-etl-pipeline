@@ -3,6 +3,7 @@ from pyiceberg.catalog import load_catalog
 from etl_core.io.loaders.base_io_loader import BaseLoader
 from etl_core.config import logger
 
+
 class IcebergLoader(BaseLoader):
     """
     Loads data from an Apache Iceberg table into a pandas DataFrame.

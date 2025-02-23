@@ -1,5 +1,6 @@
 import os
 
+
 class EnvironmentConfig:
     """Configuration related to the runtime environment (dev/staging/prod)."""
 

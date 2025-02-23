@@ -2,6 +2,7 @@ import pandas as pd
 from etl_core.io.writers.base_io_writer import BaseWriter
 from etl_core.config import logger
 
+
 class CSVWriter(BaseWriter):
     """
     Writes a pandas DataFrame to a local CSV file.

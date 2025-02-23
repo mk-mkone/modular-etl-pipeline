@@ -3,6 +3,7 @@ from pymongo import MongoClient
 from etl_core.io.loaders.base_io_loader import BaseLoader
 from etl_core.config import logger
 
+
 class MongoLoader(BaseLoader):
     """
     Loads documents from a MongoDB collection into a DataFrame.

@@ -4,8 +4,14 @@ from etl_core.orchestration.pipeline_executor import PipelineExecutor
 from etl_core.base.base_task import BaseTask
 from typing import List, Dict
 
+
 class TaskScheduler:
-    def __init__(self, tasks: List[BaseTask], dependencies: Dict[str, List[str]], interval_seconds: int):
+    def __init__(
+        self,
+        tasks: List[BaseTask],
+        dependencies: Dict[str, List[str]],
+        interval_seconds: int,
+    ):
         self.executor = PipelineExecutor(tasks=tasks, dependencies=dependencies)
         self.interval = interval_seconds
 

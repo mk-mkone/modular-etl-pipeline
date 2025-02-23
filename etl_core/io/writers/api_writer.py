@@ -3,6 +3,7 @@ import requests
 from etl_core.io.writers.base_io_writer import BaseWriter
 from etl_core.config import logger
 
+
 class APIWriter(BaseWriter):
     """
     Sends DataFrame rows to a REST API via POST.

@@ -5,6 +5,7 @@ from etl_core.base import TransformTask
 from pipelines.projet_exemple.tasks.user_source import UsersSource
 from pipelines.projet_exemple.tasks.order_source import OrdersSource
 
+
 class EnrichedOrdersTransform(TransformTask):
     def requires(self):
         return [UsersSource(), OrdersSource()]

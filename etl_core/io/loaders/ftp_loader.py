@@ -4,6 +4,7 @@ import io
 from etl_core.io.loaders.base_io_loader import BaseLoader
 from etl_core.config import logger
 
+
 class FTPLoader(BaseLoader):
     """
     Loads a CSV file from an FTP server into a pandas DataFrame.
